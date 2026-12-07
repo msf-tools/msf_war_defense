@@ -14,7 +14,7 @@ function metadataTypeLabel(types) {
   return 'Roster trait'
 }
 
-export default function FilterPanel({ characters, tags, filters, onChange, onReset }) {
+export default function FilterPanel({ characters, tags, filters, rateLabel, battleLabel, onChange, onReset }) {
   const set = (partial) => onChange({ ...filters, ...partial })
   const options = useMemo(() => [
     ...characters.map((character) => ({
@@ -53,8 +53,7 @@ export default function FilterPanel({ characters, tags, filters, onChange, onRes
     <section className="filter-panel" aria-labelledby="filter-heading">
       <div className="section-heading">
         <div>
-          <p className="eyebrow">Build a matchup</p>
-          <h2 id="filter-heading">Find the defense you need</h2>
+          <h2 id="filter-heading">Filter squads</h2>
         </div>
         <button type="button" className="button button--ghost" onClick={onReset}>Reset filters</button>
       </div>
@@ -91,7 +90,7 @@ export default function FilterPanel({ characters, tags, filters, onChange, onRes
           </div>
         </fieldset>
         <label>
-          Minimum battles
+          Minimum {battleLabel.toLowerCase()}
           <input
             type="number"
             min="0"
@@ -101,7 +100,7 @@ export default function FilterPanel({ characters, tags, filters, onChange, onRes
           />
         </label>
         <label>
-          Minimum defend rate
+          Minimum {rateLabel.toLowerCase()}
           <span className="input-suffix">
             <input
               type="number"

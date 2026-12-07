@@ -13,20 +13,20 @@ const teams = [
   {
     characters: [{ id: 'Alpha', name: 'Alpha' }, { id: 'Beta', name: 'Beta' }],
     totalBattles: 500,
-    defensiveWins: 250,
-    defendRate: 50,
+    wins: 250,
+    rate: 50,
   },
   {
     characters: [{ id: 'Alpha', name: 'Alpha' }, { id: 'Gamma', name: 'Gamma' }],
     totalBattles: 300,
-    defensiveWins: 180,
-    defendRate: 60,
+    wins: 180,
+    rate: 60,
   },
   {
     characters: [{ id: 'Solo', name: 'Solo' }],
     totalBattles: 100,
-    defensiveWins: 70,
-    defendRate: 70,
+    wins: 70,
+    rate: 70,
   },
 ]
 

@@ -1,6 +1,6 @@
 # MSF War Defense Browser
 
-A fast, mobile-friendly browser for aggregate **Marvel Strike Force Alliance War defense** results. It helps players compare defensive squads by defend rate, defensive wins, and battle volume, then narrow the field with character and official-metadata includes, exclusions, thresholds, and `ALL` / `ANY` matching.
+Browse 30 days of aggregate Marvel Strike Force War Defense, War Offense, and Cosmic Crucible results. Filter squads by character, trait, win rate, and battle volume with `ALL` or `ANY` matching. Crucible supports division and room filters.
 
 The site is a static React application. It never receives an MSF API credential and never calls an authenticated MSF API from a player's browser.
 
@@ -8,18 +8,14 @@ The published site includes a plain-language [`privacy.html`](public/privacy.htm
 
 ## How the data path works
 
-```text
-Documented character API ──┐
-                           ├── scheduled GitHub Action ── validated static JSON ── React app
-Provisional War service ───┘
-```
+The scheduled GitHub Action fetches four routes from the [MSF Developer API](https://developer.marvelstrikeforce.com/beta/msf-api.json).
 
-- Character names, portrait URLs, visible traits, hidden traits, and event traits come from the documented [`GET /game/v1/characters`](https://developer.marvelstrikeforce.com/beta/msf-api.json) Developer API.
-- Aggregate defensive-team statistics come from the official site's [`getWarMeta?type=defense`](https://api-prod.marvelstrikeforce.com/services/getWarMeta?type=defense) service.
-- The aggregate War service is **not present in the documented Developer API**. It is an undocumented, provisional dependency that may change or disappear. Confirmation from Scopely or the official MSF API community is prudent before treating it as permanent.
-- The frontend reads only [`public/data/war-defense.json`](public/data/war-defense.json). Raw upstream response shapes stop at the ingestion layer.
+- `/game/v1/characters` supplies the shared catalog of character names, portraits, and traits.
+- `/game/v1/analysis/war/defense` supplies holds and attempts for each defending squad.
+- `/game/v1/analysis/war/offense` supplies wins and attempts for each attacking squad.
+- `/game/v1/analysis/crucible/defense` supplies first-attack holds and defeats, scoped by `division` and `stage`. Scopely includes canceled attacks in holds.
 
-The snapshot tracks War-result freshness separately from character-metadata freshness. If the authenticated character request is unavailable, the pipeline can still update War results while retaining the last validated character names and portraits.
+The React app loads the validated static JSON in [`public/data/`](public/data/). War Defense contains the shared character catalog. War Offense and each Crucible division store compact squad records. The card comparison matches the same squad across War Defense and Offense using its character IDs. Each figure describes the squad's overall performance in that mode.
 
 ## Local development
 
@@ -30,7 +26,7 @@ npm install
 npm run dev
 ```
 
-Vite serves the app locally and uses `/msf_war_defense/` as its production base path for GitHub Pages. Character and tag selections are reflected in URL parameters, so a filtered view can be bookmarked or shared.
+Vite serves the app locally and uses `/msf_war_defense/` as its production base path for GitHub Pages. Character and tag selections, the analysis mode, and the Crucible division and room are reflected in URL parameters for bookmarking and sharing.
 
 The include and exclude selectors combine character names with official MSF metadata such as alignment, location, origin, role, team affiliation, hidden traits, and event traits. Each selected item becomes a separate removable chip. `ALL` requires every included character or metadata value somewhere on the squad; `ANY` accepts at least one included item. Exclusions always remove a squad when any selected character or metadata value matches.
 
@@ -60,13 +56,14 @@ Then run:
 
 ```bash
 npm run refresh-data
+npm run refresh-analysis
 ```
 
-The command uses the OAuth client-credentials flow, fetches every character page, fetches the aggregate War response once, joins the two sources, validates the result, and atomically replaces the static snapshot only after every check passes. Secret values are never printed or written to output.
+Both commands authenticate with OAuth client credentials. The first updates War Defense and the shared character catalog. The second fetches War Offense and all supported Crucible division and room combinations. Each feed is validated before its snapshot is atomically replaced.
 
-### Refresh War results without OAuth
+### Refresh War Defense with the saved character catalog
 
-If the character credentials are temporarily unavailable, the operator can still fetch current aggregate War results and reuse the character catalog from the last-known-good snapshot:
+When the character request is unavailable and the analysis API is healthy, fetch current War Defense results with the saved character catalog:
 
 ```bash
 npm run refresh-data -- --war-only
@@ -81,7 +78,7 @@ npm run refresh-data -- --war-only \
   --character-overrides-file data/bootstrap-character-overrides.json
 ```
 
-The override file must include `meta.observedAt`, and the snapshot records its source, observation time, and record count separately. This is a temporary enrichment path, not a replacement for the documented character API. A successful full authenticated refresh removes the bootstrap annotation and replaces the catalog with API data.
+The override file must include `meta.observedAt`, and the snapshot records its source, observation time, and record count separately. A successful full authenticated refresh removes the bootstrap annotation and replaces the catalog with API data.
 
 ### Build from operator-provided files
 
@@ -114,17 +111,17 @@ Before writing, the ingestion code verifies that:
 - reordered duplicate squads are collapsed deterministically, retaining the record with the greatest battle count (then the greatest defensive-win count);
 - the checked-in content hash matches the team data.
 
-If fetching, parsing, joining, validation, testing, linting, or building fails, the workflow exits without committing. The prior checked-in snapshot remains the runtime data. Snapshot timestamps change only when team content or the schema changes, avoiding daily timestamp-only commits.
+If an Offense or Crucible feed fails, the refresh keeps its previous validated snapshot. A failing Defense refresh or a failed validation, test, lint, or build blocks the commit. Snapshot timestamps advance when content, source provenance, or the schema changes.
 
 ## Scheduled refresh
 
-[`update-data.yml`](.github/workflows/update-data.yml) runs once daily at 12:17 UTC and can also be dispatched manually. It first attempts a full refresh. If character authentication fails, it automatically attempts the validated War-only fallback so current aggregate results are not unnecessarily blocked. A full refresh requires these GitHub Actions secrets:
+[`update-data.yml`](.github/workflows/update-data.yml) runs once daily at 12:17 UTC and can also be dispatched manually. It refreshes Defense and the catalog, then Offense and Crucible. If the first refresh fails, it retries Defense with the saved catalog. The workflow uses these GitHub Actions secrets:
 
 - `MSF_CLIENT_ID`
 - `MSF_CLIENT_SECRET`
 - `MSF_API_KEY`
 
-After a valid refresh it runs tests, linting, and the production build. It commits only a meaningful change to `public/data/war-defense.json`. Do not place secrets in repository variables, frontend environment variables, fixtures, screenshots, or generated files.
+After a valid refresh it runs tests, linting, and the production build. It commits only meaningful changes to `public/data/`. Do not place secrets in repository variables, frontend environment variables, fixtures, screenshots, or generated files.
 
 ## GitHub Pages deployment
 
@@ -151,7 +148,7 @@ Check the client credentials, API key, developer-portal access, and API status. 
 
 ### War endpoint timeout or schema error
 
-The aggregate endpoint is provisional. Retry once later, inspect its response outside the browser, and update normalization/tests only after confirming an intentional format change. Never weaken validation merely to force a refresh through.
+Retry later and compare the live response with the Developer API schema and the previous snapshot before updating normalization.
 
 ### Suspicious record or portrait drop
 

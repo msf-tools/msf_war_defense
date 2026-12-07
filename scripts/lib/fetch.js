@@ -27,12 +27,6 @@ async function fetchJson(url, options = {}) {
   }
 }
 
-export async function fetchWarMeta() {
-  return fetchJson(WAR_SOURCE, {
-    headers: { Accept: 'application/json', 'User-Agent': 'MSFWarDefense/1.0 (Server)' },
-  })
-}
-
 async function fetchAccessToken() {
   const credentials = Buffer.from(`${requiredEnv('MSF_CLIENT_ID')}:${requiredEnv('MSF_CLIENT_SECRET')}`).toString('base64')
   const payload = await fetchJson(TOKEN_URL, {
@@ -48,14 +42,23 @@ async function fetchAccessToken() {
   return payload.access_token
 }
 
-export async function fetchAllCharacters() {
+export async function createMsfClient() {
+  const apiKey = requiredEnv('MSF_API_KEY')
   const token = await fetchAccessToken()
   const headers = {
     Authorization: `Bearer ${token}`,
-    'x-api-key': requiredEnv('MSF_API_KEY'),
+    'x-api-key': apiKey,
     'User-Agent': 'MSFWarDefense/1.0 (Server)',
     Accept: 'application/json',
   }
+  return (url) => fetchJson(url, { headers, redirect: 'error' })
+}
+
+export function fetchWarMeta(request) {
+  return request(WAR_SOURCE)
+}
+
+export async function fetchAllCharacters(request) {
   const characters = []
   let page = 1
   const perPage = 20
@@ -72,7 +75,7 @@ export async function fetchAllCharacters() {
       page: String(page),
       perPage: String(perPage),
     }).toString()
-    const payload = await fetchJson(url, { headers })
+    const payload = await request(url)
     const batch = Array.isArray(payload.data) ? payload.data : payload
     if (!Array.isArray(batch)) throw new Error(`Character page ${page} did not contain an array`)
     if (!batch.length) break
