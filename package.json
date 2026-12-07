@@ -10,7 +10,8 @@
     "lint": "eslint .",
     "test": "node --test",
     "refresh-data": "node scripts/build-data.js",
-    "validate-data": "node scripts/validate-data.js"
+    "validate-data": "node scripts/validate-data.js",
+    "refresh-analysis": "node scripts/refresh-analysis.js"
   },
   "dependencies": {
     "react": "^19.2.4",

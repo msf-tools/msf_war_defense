@@ -1,10 +1,12 @@
 import { createHash } from 'node:crypto'
+import { getSquadKey, winRate } from '../../src/utils/views.js'
 
 export const SCHEMA_VERSION = 5
 export const CHARACTER_SOURCE = 'https://api.marvelstrikeforce.com/game/v1/characters'
-export const WAR_SOURCE = 'https://api-prod.marvelstrikeforce.com/services/getWarMeta?type=defense'
+export const WAR_SOURCE = 'https://api.marvelstrikeforce.com/game/v1/analysis/war/defense'
 export const CHARACTER_BOOTSTRAP_SOURCE = 'https://marvelstrikeforce.com/en/characters'
 
+const WAR_SOURCE_ID = 'official-msf-war-defense-api'
 const MIN_SQUAD_COUNT = 50
 const MIN_CHARACTER_COUNT = 100
 const MAX_RECORD_DROP_RATIO = 0.4
@@ -24,8 +26,7 @@ function assertNonNegativeInteger(value, label) {
 }
 
 export function calculateDefendRate(defensiveWins, totalBattles) {
-  if (totalBattles === 0) return 0
-  return Math.round((defensiveWins / totalBattles) * 1000) / 10
+  return winRate(defensiveWins, totalBattles)
 }
 
 export function normalizeWarResponse(payload) {
@@ -59,7 +60,7 @@ export function normalizeWarResponse(payload) {
       defensiveWins,
       defendRate: calculateDefendRate(defensiveWins, totalBattles),
     }
-    const key = [...squad].sort().join('|')
+    const key = getSquadKey(squad)
     const existing = bySquad.get(key)
     if (existing) {
       duplicateCount += 1
@@ -249,7 +250,8 @@ export function buildSnapshot({
   const contractChanged = previousSnapshot?.meta?.schemaVersion !== SCHEMA_VERSION ||
     !previousSnapshot?.meta?.warDataAsOf ||
     !previousSnapshot?.meta?.characterDataAsOf ||
-    previousSnapshot?.meta?.characterOverrideCount === undefined
+    previousSnapshot?.meta?.characterOverrideCount === undefined ||
+    previousSnapshot?.meta?.sources?.war?.id !== WAR_SOURCE_ID
   const materialChanged = contentChanged || provenanceChanged || contractChanged
   const generatedAt = !materialChanged && previousSnapshot?.meta?.generatedAt
     ? previousSnapshot.meta.generatedAt
@@ -285,7 +287,7 @@ export function buildSnapshot({
       contentHash: hash,
       sources: {
         characters: { id: 'official-msf-character-api', url: CHARACTER_SOURCE, documented: true },
-        war: { id: 'official-site-war-defense-service', url: WAR_SOURCE, documented: false },
+        war: { id: WAR_SOURCE_ID, url: WAR_SOURCE, documented: true },
         ...(characterOverrideCount > 0 ? {
           characterBootstrap: {
             id: 'official-msf-character-directory',

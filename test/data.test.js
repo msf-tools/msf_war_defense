@@ -199,3 +199,14 @@ test('clears bootstrap provenance after an identical authenticated catalog refre
   assert.equal(authenticated.snapshot.meta.characterDataAsOf, '2026-08-31T11:45:00.000Z')
   assert.equal(authenticated.snapshot.meta.sources.characterBootstrap, undefined)
 })
+
+test('publishes the documented source even when the old defense feed had identical data', () => {
+  const options = { warResponse: makeWar(), charactersResponse: makeCharacters() }
+  const { snapshot: previous } = buildSnapshot(options)
+  previous.meta.sources.war = { id: 'official-site-war-defense-service', documented: false }
+  const { snapshot, changed } = buildSnapshot({ ...options, previousSnapshot: previous })
+  assert.equal(changed, true)
+  assert.equal(snapshot.meta.contentHash, previous.meta.contentHash)
+  assert.equal(snapshot.meta.sources.war.documented, true)
+  assert.match(snapshot.meta.sources.war.url, /\/game\/v1\/analysis\/war\/defense$/)
+})

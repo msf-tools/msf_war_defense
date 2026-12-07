@@ -5,7 +5,7 @@ import { dirname, resolve } from 'node:path'
 import { loadEnvFile } from 'node:process'
 import { fileURLToPath } from 'node:url'
 import { buildSnapshot } from './lib/data.js'
-import { fetchAllCharacters, fetchWarMeta } from './lib/fetch.js'
+import { createMsfClient, fetchAllCharacters, fetchWarMeta } from './lib/fetch.js'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const outputPath = resolve(root, 'public/data/war-defense.json')
@@ -112,11 +112,12 @@ async function main() {
     ])
   } else if (warOnly) {
     console.log('Fetching current aggregate War data and reusing the last validated character catalog…')
-    warResponse = await fetchWarMeta()
+    warResponse = await fetchWarMeta(await createMsfClient())
     charactersResponse = previousSnapshot.characters || previousSnapshot.teams.flatMap((team) => team.characters)
   } else {
     console.log('Fetching current aggregate War and character data…')
-    ;[warResponse, charactersResponse] = await Promise.all([fetchWarMeta(), fetchAllCharacters()])
+    const request = await createMsfClient()
+    ;[warResponse, charactersResponse] = await Promise.all([fetchWarMeta(request), fetchAllCharacters(request)])
   }
   if (characterOverridesFile) {
     const overridesResponse = await readJson(characterOverridesFile, 'character override')

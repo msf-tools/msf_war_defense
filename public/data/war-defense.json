@@ -1,11 +1,11 @@
 {
   "meta": {
     "schemaVersion": 5,
-    "generatedAt": "2026-12-07T16:21:22.936Z",
-    "dataChangedAt": "2026-12-07T16:21:22.936Z",
-    "sourceDataAsOf": "2026-12-07T16:21:22.936Z",
-    "warDataAsOf": "2026-12-07T16:21:22.936Z",
-    "characterDataAsOf": "2026-12-07T16:21:22.936Z",
+    "generatedAt": "2026-12-07T16:37:25.692Z",
+    "dataChangedAt": "2026-12-07T16:37:25.692Z",
+    "sourceDataAsOf": "2026-12-07T16:37:25.692Z",
+    "warDataAsOf": "2026-12-07T16:37:25.692Z",
+    "characterDataAsOf": "2026-12-07T16:37:25.692Z",
     "characterOverrideCount": 0,
     "characterOverrideDataAsOf": null,
     "squadCount": 1000,
@@ -21,9 +21,9 @@
         "documented": true
       },
       "war": {
-        "id": "official-site-war-defense-service",
-        "url": "https://api-prod.marvelstrikeforce.com/services/getWarMeta?type=defense",
-        "documented": false
+        "id": "official-msf-war-defense-api",
+        "url": "https://api.marvelstrikeforce.com/game/v1/analysis/war/defense",
+        "documented": true
       }
     }
   },
