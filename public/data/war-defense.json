@@ -1,11 +1,11 @@
 {
   "meta": {
     "schemaVersion": 5,
-    "generatedAt": "2026-12-14T03:44:13.797Z",
-    "dataChangedAt": "2026-12-14T03:44:13.797Z",
-    "sourceDataAsOf": "2026-12-14T03:44:13.797Z",
-    "warDataAsOf": "2026-12-14T03:44:13.797Z",
-    "characterDataAsOf": "2026-12-14T03:44:13.797Z",
+    "generatedAt": "2026-12-15T10:00:16.788Z",
+    "dataChangedAt": "2026-12-15T10:00:16.788Z",
+    "sourceDataAsOf": "2026-12-15T10:00:16.788Z",
+    "warDataAsOf": "2026-12-15T10:00:16.788Z",
+    "characterDataAsOf": "2026-12-15T10:00:16.788Z",
     "characterOverrideCount": 0,
     "characterOverrideDataAsOf": null,
     "squadCount": 1000,
@@ -13,7 +13,7 @@
     "unmappedCharacterCount": 0,
     "duplicateRecordCount": 0,
     "portraitCoverage": 1,
-    "contentHash": "55c65557be2be92092aa37291ee8a039b04dc4b3f3b4e0ebd2f460a6504db7ea",
+    "contentHash": "459e0f5d8a455337b0de69dec51899f2f9535b84e6fd7fc1321c3d15fde9ea51",
     "sources": {
       "characters": {
         "id": "official-msf-character-api",
@@ -726,12 +726,12 @@
           "name": "COUPLES"
         },
         {
-          "id": "Encore",
-          "name": "ENCORE"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "Encore",
+          "name": "ENCORE"
         }
       ]
     },
@@ -1039,7 +1039,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Omega",
@@ -1457,12 +1457,12 @@
       ],
       "eventTraits": [
         {
-          "id": "Encore",
-          "name": "ENCORE"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "Encore",
+          "name": "ENCORE"
         }
       ]
     },
@@ -1688,12 +1688,12 @@
           "name": "CHAOS TEAM"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "MaestroChallengers",
@@ -2177,16 +2177,16 @@
           "name": "COUPLES"
         },
         {
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
+        },
+        {
           "id": "Encore",
           "name": "ENCORE"
         },
         {
           "id": "Golden_Age",
           "name": "GOLDEN AGE"
-        },
-        {
-          "id": "Latveria",
-          "name": "Latveria"
         }
       ]
     },
@@ -2291,7 +2291,7 @@
         },
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         }
       ]
     },
@@ -2860,12 +2860,12 @@
           "name": "CHAOS TEAM"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "MaestroChallengers",
@@ -3149,12 +3149,12 @@
       "invisibleTraits": [],
       "eventTraits": [
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         }
       ]
     },
@@ -3855,7 +3855,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Omega",
@@ -3901,76 +3901,6 @@
           "name": "VILLAIN"
         }
       ],
-      "invisibleTraits": [],
-      "eventTraits": []
-    },
-    {
-      "id": "PVE_Event_Boss_Doom",
-      "name": "Doctor Doom",
-      "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_PVE_Event_Boss_Doom_6abe1bdd.png",
-      "traits": [
-        {
-          "id": "AcolyteOfDoom",
-          "name": "ACOLYTE OF DOOM"
-        },
-        {
-          "id": "AmazingAvenger",
-          "name": "AMAZING AVENGER"
-        },
-        {
-          "id": "Champion",
-          "name": "CHAMPION"
-        },
-        {
-          "id": "Controller",
-          "name": "CONTROLLER"
-        },
-        {
-          "id": "Global",
-          "name": "GLOBAL"
-        },
-        {
-          "id": "ImmortalWeapon",
-          "name": "IMMORTAL WEAPON"
-        },
-        {
-          "id": "InsidiousSix",
-          "name": "INSIDIOUS SIX"
-        },
-        {
-          "id": "IronRaider",
-          "name": "IRON RAIDER"
-        },
-        {
-          "id": "Mystic",
-          "name": "MYSTIC"
-        },
-        {
-          "id": "Mythic",
-          "name": "MYTHIC"
-        },
-        {
-          "id": "Tech",
-          "name": "TECH"
-        },
-        {
-          "id": "Villain",
-          "name": "VILLAIN"
-        }
-      ],
-      "invisibleTraits": [
-        {
-          "id": "Chargeable",
-          "name": "Chargeable"
-        }
-      ],
-      "eventTraits": []
-    },
-    {
-      "id": "Doom2099",
-      "name": "Doctor Doom 2099",
-      "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Doom2099_5e69f927.png",
-      "traits": [],
       "invisibleTraits": [],
       "eventTraits": []
     },
@@ -4079,12 +4009,12 @@
           "name": "ANXIETY"
         },
         {
-          "id": "Encore",
-          "name": "ENCORE"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "Encore",
+          "name": "ENCORE"
         }
       ]
     },
@@ -4380,6 +4310,14 @@
       "eventTraits": []
     },
     {
+      "id": "Doom2099",
+      "name": "Doom2099",
+      "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Doom2099_5e69f927.png",
+      "traits": [],
+      "invisibleTraits": [],
+      "eventTraits": []
+    },
+    {
       "id": "DoomBot",
       "name": "Doombot",
       "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Doom_64090095.png",
@@ -4493,12 +4431,12 @@
       "invisibleTraits": [],
       "eventTraits": [
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "TowerChallenger4",
@@ -5385,7 +5323,7 @@
         },
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         }
       ]
     },
@@ -5640,7 +5578,7 @@
         },
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         }
       ]
     },
@@ -5736,12 +5674,12 @@
           "name": "CHAPTER 1 - HARBINGER"
         },
         {
-          "id": "KnullChallengers",
-          "name": "KNULL CHALLENGERS"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "KnullChallengers",
+          "name": "KNULL CHALLENGERS"
         }
       ]
     },
@@ -6956,16 +6894,16 @@
           "name": "COUPLES"
         },
         {
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
+        },
+        {
           "id": "Encore",
           "name": "ENCORE"
         },
         {
           "id": "SPB_05_Gamma",
           "name": "FEAR"
-        },
-        {
-          "id": "Latveria",
-          "name": "Latveria"
         },
         {
           "id": "MaestroChallengers",
@@ -7048,12 +6986,12 @@
       "invisibleTraits": [],
       "eventTraits": [
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         }
       ]
     },
@@ -7576,16 +7514,16 @@
           "name": "CHAOS TEAM"
         },
         {
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
+        },
+        {
           "id": "Encore",
           "name": "ENCORE"
         },
         {
           "id": "SPB_05_Gamma",
           "name": "FEAR"
-        },
-        {
-          "id": "Latveria",
-          "name": "Latveria"
         },
         {
           "id": "TowerChallenger",
@@ -7762,12 +7700,12 @@
           "name": "CHAPTER 2 - CONQUEROR"
         },
         {
-          "id": "Golden_Age",
-          "name": "GOLDEN AGE"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "Golden_Age",
+          "name": "GOLDEN AGE"
         },
         {
           "id": "SPB_05_Beta",
@@ -7804,12 +7742,12 @@
       "invisibleTraits": [],
       "eventTraits": [
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         }
       ]
     },
@@ -8561,7 +8499,7 @@
         },
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Beta",
@@ -8777,12 +8715,12 @@
           "name": "BEST AVENGER BUDDIES"
         },
         {
-          "id": "Encore",
-          "name": "ENCORE"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "Encore",
+          "name": "ENCORE"
         }
       ]
     },
@@ -8961,12 +8899,12 @@
           "name": "CHAOS TEAM"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "MaestroChallengers",
@@ -9377,12 +9315,12 @@
       ],
       "eventTraits": [
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         }
       ]
     },
@@ -9539,7 +9477,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "MaestroChallengers",
@@ -9584,12 +9522,12 @@
       "invisibleTraits": [],
       "eventTraits": [
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         }
       ]
     },
@@ -9678,7 +9616,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Omega",
@@ -9839,7 +9777,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "MSFOriginal",
@@ -9894,7 +9832,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "MSFOriginal",
@@ -10838,7 +10776,7 @@
         },
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         }
       ]
     },
@@ -11084,7 +11022,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Omega",
@@ -11232,7 +11170,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Omega",
@@ -11375,7 +11313,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Omega",
@@ -11462,7 +11400,7 @@
         },
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Omega",
@@ -12147,7 +12085,7 @@
         },
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Beta",
@@ -12377,7 +12315,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Omega",
@@ -12674,12 +12612,12 @@
           "name": "BEST SPIDER BUDDIES"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "TowerChallenger4",
@@ -13196,7 +13134,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         }
       ]
     },
@@ -13543,7 +13481,7 @@
         },
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "TowerChallenger3",
@@ -13849,12 +13787,12 @@
       ],
       "eventTraits": [
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "TowerChallenger",
@@ -14135,7 +14073,7 @@
         },
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Omega",
@@ -14459,7 +14397,7 @@
         },
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Omega",
@@ -14860,6 +14798,68 @@
       "eventTraits": []
     },
     {
+      "id": "PVE_Event_Boss_Doom",
+      "name": "PVE Event Boss Doom",
+      "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_PVE_Event_Boss_Doom_6abe1bdd.png",
+      "traits": [
+        {
+          "id": "AcolyteOfDoom",
+          "name": "ACOLYTE OF DOOM"
+        },
+        {
+          "id": "AmazingAvenger",
+          "name": "AMAZING AVENGER"
+        },
+        {
+          "id": "Champion",
+          "name": "CHAMPION"
+        },
+        {
+          "id": "Controller",
+          "name": "CONTROLLER"
+        },
+        {
+          "id": "Global",
+          "name": "GLOBAL"
+        },
+        {
+          "id": "ImmortalWeapon",
+          "name": "IMMORTAL WEAPON"
+        },
+        {
+          "id": "InsidiousSix",
+          "name": "INSIDIOUS SIX"
+        },
+        {
+          "id": "IronRaider",
+          "name": "IRON RAIDER"
+        },
+        {
+          "id": "Mystic",
+          "name": "MYSTIC"
+        },
+        {
+          "id": "Mythic",
+          "name": "MYTHIC"
+        },
+        {
+          "id": "Tech",
+          "name": "TECH"
+        },
+        {
+          "id": "Villain",
+          "name": "VILLAIN"
+        }
+      ],
+      "invisibleTraits": [
+        {
+          "id": "Chargeable",
+          "name": "Chargeable"
+        }
+      ],
+      "eventTraits": []
+    },
+    {
       "id": "Pyro",
       "name": "Pyro",
       "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Pyro_0724215d.png",
@@ -15128,12 +15128,12 @@
           "name": "CHAOS TEAM"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "TowerChallenger2",
@@ -15480,12 +15480,12 @@
           "name": "CHAPTER 4 - ANNIHILATION WAVE"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         }
       ]
     },
@@ -15910,12 +15910,12 @@
           "name": "COUPLES"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         }
       ]
     },
@@ -16525,7 +16525,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Omega",
@@ -16642,12 +16642,12 @@
       "invisibleTraits": [],
       "eventTraits": [
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         }
       ]
     },
@@ -16794,7 +16794,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Beta",
@@ -16935,7 +16935,7 @@
         },
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "MaestroChallengers",
@@ -17224,7 +17224,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "MaestroChallengers",
@@ -17446,7 +17446,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         }
       ]
     },
@@ -17850,7 +17850,7 @@
         },
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "MaestroChallengers",
@@ -18041,16 +18041,16 @@
           "name": "CHAOS TEAM"
         },
         {
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
+        },
+        {
           "id": "Encore",
           "name": "ENCORE"
         },
         {
           "id": "SPB_05_Gamma",
           "name": "FEAR"
-        },
-        {
-          "id": "Latveria",
-          "name": "Latveria"
         },
         {
           "id": "TowerChallenger",
@@ -18356,7 +18356,7 @@
         },
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "WebSlinger",
@@ -18491,7 +18491,7 @@
         },
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "MSFOriginal",
@@ -18583,12 +18583,12 @@
           "name": "CHAOS TEAM"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "TowerChallenger2",
@@ -18835,7 +18835,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         }
       ]
     },
@@ -18990,12 +18990,12 @@
           "name": "CHAOS TEAM"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "MaestroChallengers",
@@ -19787,7 +19787,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "SPB_05_Omega",
@@ -19967,12 +19967,12 @@
           "name": "CHAPTER 2 - CONQUEROR"
         },
         {
-          "id": "Golden_Age",
-          "name": "GOLDEN AGE"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "Golden_Age",
+          "name": "GOLDEN AGE"
         },
         {
           "id": "SPB_05_Beta",
@@ -20160,12 +20160,12 @@
           "name": "COUPLES"
         },
         {
-          "id": "Encore",
-          "name": "ENCORE"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "Encore",
+          "name": "ENCORE"
         }
       ]
     },
@@ -20634,7 +20634,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         }
       ]
     },
@@ -20733,12 +20733,12 @@
           "name": "BEST VILLAIN BUDDIES"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "TowerChallenger3",
@@ -21009,12 +21009,12 @@
           "name": "CHAOS TEAM"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "MaestroChallengers",
@@ -21186,7 +21186,7 @@
       "eventTraits": [
         {
           "id": "Latveria",
-          "name": "Latveria"
+          "name": "DOOMBRINGER"
         },
         {
           "id": "MSFOriginal",
@@ -21556,12 +21556,12 @@
           "name": "COUPLES"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "TowerChallenger3",
@@ -21779,16 +21779,16 @@
           "name": "CHAOS TEAM"
         },
         {
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
+        },
+        {
           "id": "Encore",
           "name": "ENCORE"
         },
         {
           "id": "SPB_05_Gamma",
           "name": "FEAR"
-        },
-        {
-          "id": "Latveria",
-          "name": "Latveria"
         },
         {
           "id": "MaestroChallengers",
@@ -21993,12 +21993,12 @@
           "name": "CHAOS TEAM"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "MaestroChallengers",
@@ -22080,12 +22080,12 @@
       "invisibleTraits": [],
       "eventTraits": [
         {
-          "id": "Golden_Age",
-          "name": "GOLDEN AGE"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "Golden_Age",
+          "name": "GOLDEN AGE"
         }
       ]
     },
@@ -22281,12 +22281,12 @@
           "name": "BEST MUTANT BUDDIES"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         }
       ]
     },
@@ -22331,12 +22331,12 @@
           "name": "CHAPTER 4 - ANNIHILATION WAVE"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         }
       ]
     },
@@ -22381,12 +22381,12 @@
           "name": "CHAOS TEAM"
         },
         {
-          "id": "SPB_05_Gamma",
-          "name": "FEAR"
+          "id": "Latveria",
+          "name": "DOOMBRINGER"
         },
         {
-          "id": "Latveria",
-          "name": "Latveria"
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "MaestroChallengers",

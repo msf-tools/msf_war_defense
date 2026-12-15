@@ -1,5 +1,5 @@
 {
-  "meta": {"schemaVersion":1,"source":"https://api.marvelstrikeforce.com/game/v1/analysis/war/offense","contentHash":"d0408a6e5862314b08ceb2aad9ed9a10b1096564f8aeb64e282906fdee4f64c6","dataAsOf":"2026-12-14T03:44:18.568Z"},
+  "meta": {"schemaVersion":1,"source":"https://api.marvelstrikeforce.com/game/v1/analysis/war/offense","contentHash":"cb0844665e1042d2de2ec990e04a62822193132aed39306b2a7d50e0545f8adb","dataAsOf":"2026-12-15T10:00:21.711Z"},
   "datasets": {
     "all": [
       {"squad":["Darkstar","OmegaRed","RedGuardian","UrsaMajor","Yelena"],"total":91499,"wins":82125},
@@ -998,8 +998,8 @@
       {"squad":["Ironheart","Kahhori","Medusa","Mephisto","MsMarvelClassic"],"total":100,"wins":94},
       {"squad":["CyclopsMighty","Rogue","X23"],"total":100,"wins":92},
       {"squad":["Knull","Riot","SymbioteSilverSurfer","Toxin","Venom"],"total":100,"wins":89},
+      {"squad":["Blastaar","Maestro","Mephisto","Odin","Quasar"],"total":100,"wins":87},
       {"squad":["Daken","Dracula","Morbius","Oath","OldManLogan"],"total":100,"wins":84},
-      {"squad":["AdamWarlock","Gamora","Nebula","PhylaVell"],"total":100,"wins":83},
       {"squad":["EmmaFrost","FranklinRichards","InvisibleWomanMCU","Mephisto","MrFantasticMCU"],"total":100,"wins":76}
     ]
   }
