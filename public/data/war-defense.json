@@ -1,19 +1,19 @@
 {
   "meta": {
     "schemaVersion": 5,
-    "generatedAt": "2026-12-17T17:54:03.089Z",
-    "dataChangedAt": "2026-12-17T17:54:03.089Z",
-    "sourceDataAsOf": "2026-12-17T17:54:03.089Z",
-    "warDataAsOf": "2026-12-17T17:54:03.089Z",
-    "characterDataAsOf": "2026-12-17T17:54:03.089Z",
+    "generatedAt": "2026-12-18T17:41:01.827Z",
+    "dataChangedAt": "2026-12-18T17:41:01.827Z",
+    "sourceDataAsOf": "2026-12-18T17:41:01.827Z",
+    "warDataAsOf": "2026-12-18T17:41:01.827Z",
+    "characterDataAsOf": "2026-12-18T17:41:01.827Z",
     "characterOverrideCount": 0,
     "characterOverrideDataAsOf": null,
     "squadCount": 1000,
-    "characterCount": 539,
+    "characterCount": 542,
     "unmappedCharacterCount": 0,
     "duplicateRecordCount": 0,
     "portraitCoverage": 1,
-    "contentHash": "8417b5615993d9aabc2667a3230ad3df51058671707b9fffb44d0f4d48dcc3c1",
+    "contentHash": "2b79f06c16d00690a1ad1a67602a7871e3a17e49d18c6dfc2cb5438960f3d205",
     "sources": {
       "characters": {
         "id": "official-msf-character-api",
@@ -3707,6 +3707,40 @@
       ]
     },
     {
+      "id": "Deadpool2099",
+      "name": "Deadpool2099",
+      "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Deadpool2099_bf14a519.png",
+      "traits": [
+        {
+          "id": "Brawler",
+          "name": "BRAWLER"
+        },
+        {
+          "id": "Global",
+          "name": "GLOBAL"
+        },
+        {
+          "id": "Hero",
+          "name": "HERO"
+        },
+        {
+          "id": "LostInTime",
+          "name": "Lost In Time"
+        },
+        {
+          "id": "Mutant",
+          "name": "MUTANT"
+        }
+      ],
+      "invisibleTraits": [],
+      "eventTraits": [
+        {
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
+        }
+      ]
+    },
+    {
       "id": "Deathlok",
       "name": "Deathlok",
       "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Deathlok_f44f9ffd.png",
@@ -4313,9 +4347,35 @@
       "id": "Doom2099",
       "name": "Doom2099",
       "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Doom2099_5e69f927.png",
-      "traits": [],
+      "traits": [
+        {
+          "id": "Blaster",
+          "name": "BLASTER"
+        },
+        {
+          "id": "Global",
+          "name": "GLOBAL"
+        },
+        {
+          "id": "LostInTime",
+          "name": "Lost In Time"
+        },
+        {
+          "id": "Tech",
+          "name": "TECH"
+        },
+        {
+          "id": "Villain",
+          "name": "VILLAIN"
+        }
+      ],
       "invisibleTraits": [],
-      "eventTraits": []
+      "eventTraits": [
+        {
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
+        }
+      ]
     },
     {
       "id": "DoomBot",
@@ -8688,8 +8748,8 @@
           "name": "ILLUMINATI"
         },
         {
-          "id": "Legendary",
-          "name": "LEGENDARY"
+          "id": "LostInTime",
+          "name": "Lost In Time"
         },
         {
           "id": "PowerArmor",
@@ -8726,6 +8786,10 @@
         {
           "id": "Encore",
           "name": "ENCORE"
+        },
+        {
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         }
       ]
     },
@@ -14803,11 +14867,84 @@
       "eventTraits": []
     },
     {
+      "id": "Punisher2099",
+      "name": "Punisher2099",
+      "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Punisher2099_fae91b7d.png",
+      "traits": [
+        {
+          "id": "Blaster",
+          "name": "BLASTER"
+        },
+        {
+          "id": "City",
+          "name": "CITY"
+        },
+        {
+          "id": "Hero",
+          "name": "HERO"
+        },
+        {
+          "id": "LostInTime",
+          "name": "Lost In Time"
+        },
+        {
+          "id": "Skill",
+          "name": "SKILL"
+        }
+      ],
+      "invisibleTraits": [
+        {
+          "id": "Chargeable",
+          "name": "Chargeable"
+        }
+      ],
+      "eventTraits": [
+        {
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
+        }
+      ]
+    },
+    {
       "id": "PVE_Event_Boss_Doom",
       "name": "PVE Event Boss Doom",
       "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_PVE_Event_Boss_Doom_6abe1bdd.png",
-      "traits": [],
-      "invisibleTraits": [],
+      "traits": [
+        {
+          "id": "AcolyteOfDoom",
+          "name": "ACOLYTE OF DOOM"
+        },
+        {
+          "id": "Controller",
+          "name": "CONTROLLER"
+        },
+        {
+          "id": "Global",
+          "name": "GLOBAL"
+        },
+        {
+          "id": "Mystic",
+          "name": "MYSTIC"
+        },
+        {
+          "id": "Mythic",
+          "name": "MYTHIC"
+        },
+        {
+          "id": "Tech",
+          "name": "TECH"
+        },
+        {
+          "id": "Villain",
+          "name": "VILLAIN"
+        }
+      ],
+      "invisibleTraits": [
+        {
+          "id": "Chargeable",
+          "name": "Chargeable"
+        }
+      ],
       "eventTraits": []
     },
     {
@@ -18291,6 +18428,10 @@
           "name": "HERO"
         },
         {
+          "id": "LostInTime",
+          "name": "Lost In Time"
+        },
+        {
           "id": "SpiderVerse",
           "name": "SPIDER-VERSE"
         },
@@ -18308,6 +18449,10 @@
         {
           "id": "Latveria",
           "name": "DOOMBRINGER"
+        },
+        {
+          "id": "SPB_05_Gamma",
+          "name": "FEAR"
         },
         {
           "id": "WebSlinger",
@@ -19862,6 +20007,14 @@
           "name": "Chargeable"
         }
       ],
+      "eventTraits": []
+    },
+    {
+      "id": "TheMaker",
+      "name": "The Maker",
+      "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_TheMaker_9011393e.png",
+      "traits": [],
+      "invisibleTraits": [],
       "eventTraits": []
     },
     {
