@@ -1,10 +1,10 @@
 {
   "meta": {
     "schemaVersion": 5,
-    "generatedAt": "2026-12-20T17:15:58.562Z",
-    "dataChangedAt": "2026-12-20T17:15:58.562Z",
+    "generatedAt": "2026-12-21T21:01:23.194Z",
+    "dataChangedAt": "2026-12-21T21:01:23.194Z",
     "sourceDataAsOf": "2026-12-20T17:15:58.562Z",
-    "warDataAsOf": "2026-12-20T17:15:58.562Z",
+    "warDataAsOf": "2026-12-21T21:01:23.194Z",
     "characterDataAsOf": "2026-12-20T17:15:58.562Z",
     "characterOverrideCount": 0,
     "characterOverrideDataAsOf": null,
@@ -13,7 +13,7 @@
     "unmappedCharacterCount": 0,
     "duplicateRecordCount": 0,
     "portraitCoverage": 1,
-    "contentHash": "c369594198bf5e586d468e81f3293fee3162787e7cd48ff91a29c7065f0cae74",
+    "contentHash": "acb32d84916086f02b6810b59cd719206cc7810bc7294828ffbbb6934a6197e4",
     "sources": {
       "characters": {
         "id": "official-msf-character-api",
@@ -58567,39 +58567,39 @@
     {
       "characters": [
         {
-          "id": "AmadeusCho",
-          "name": "Brawn",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_AmadeusCho_0c0fc9e1.png",
+          "id": "Angel",
+          "name": "Angel",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Angel_6310563d.png",
           "isMapped": true
         },
         {
-          "id": "Apocalypse",
-          "name": "Apocalypse",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Apocalypse_a29770e5.png",
+          "id": "BlueMarvel",
+          "name": "Blue Marvel",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_BlueMarvel_9330e29f.png",
           "isMapped": true
         },
         {
-          "id": "Maestro",
-          "name": "Maestro",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Maestro_bd8714ac.png",
+          "id": "Morph",
+          "name": "Morph",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Morph_a8e2ad67.png",
           "isMapped": true
         },
         {
-          "id": "RedHulk",
-          "name": "Red Hulk",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_RedHulk_f6d56863.png",
+          "id": "StormMighty",
+          "name": "Storm (Mighty)",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_StormMighty_88e12023.png",
           "isMapped": true
         },
         {
-          "id": "TheLeader",
-          "name": "The Leader",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_TheLeader_ccdd254e.png",
+          "id": "Wolverine",
+          "name": "Wolverine",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Wolverine_ee1eea4b.png",
           "isMapped": true
         }
       ],
       "totalBattles": 89,
-      "defensiveWins": 23,
-      "defendRate": 25.8
+      "defensiveWins": 25,
+      "defendRate": 28.1
     },
     {
       "characters": [
@@ -58641,39 +58641,39 @@
     {
       "characters": [
         {
-          "id": "Crossbones",
-          "name": "Crossbones",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Crossbones_2e84f9d2.png",
+          "id": "BlueMarvel",
+          "name": "Blue Marvel",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_BlueMarvel_9330e29f.png",
           "isMapped": true
         },
         {
-          "id": "IronMonger",
-          "name": "Iron Monger",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_IronMonger_9bc2dd9a.png",
+          "id": "DaredevilModern",
+          "name": "Daredevil (Modern)",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_DaredevilModern_c9600c0f.png",
           "isMapped": true
         },
         {
-          "id": "ThanosEndgame",
-          "name": "Thanos (Endgame)",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_ThanosEndgame_83979529.png",
+          "id": "HitMonkey",
+          "name": "Hit-Monkey",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_HitMonkey_68aa16e7.png",
           "isMapped": true
         },
         {
-          "id": "UlyssesKlaue",
-          "name": "Ulysses Klaue",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_UlyssesKlaue_d91e6ae2.png",
+          "id": "Punisher",
+          "name": "Punisher",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Punisher_c270e1bc.png",
           "isMapped": true
         },
         {
-          "id": "Whiplash",
-          "name": "Whiplash",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Whiplash_87777351.png",
+          "id": "SilverSable",
+          "name": "Silver Sable",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_SilverSable_ef97ab93.png",
           "isMapped": true
         }
       ],
       "totalBattles": 89,
-      "defensiveWins": 18,
-      "defendRate": 20.2
+      "defensiveWins": 19,
+      "defendRate": 21.3
     },
     {
       "characters": [
@@ -58752,39 +58752,76 @@
     {
       "characters": [
         {
-          "id": "Maestro",
-          "name": "Maestro",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Maestro_bd8714ac.png",
+          "id": "Daken",
+          "name": "Daken",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Daken_fad050d8.png",
           "isMapped": true
         },
         {
-          "id": "MagnetoPhoenixForce",
-          "name": "Magneto (Phoenix Force)",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_MagnetoPhoenixForce_a40d4ec9.png",
+          "id": "Deathpool",
+          "name": "Deathpool",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Deathpool_da382246.png",
           "isMapped": true
         },
         {
-          "id": "OmegaRedPhoenix",
-          "name": "Omega Red (Phoenix Force)",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_OmegaRedPhoenix_f3c258e2.png",
+          "id": "OldManLogan",
+          "name": "Old Man Logan",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_OldManLogan_d9559148.png",
           "isMapped": true
         },
         {
-          "id": "Phoenix",
-          "name": "Phoenix",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Phoenix_d05c646c.png",
+          "id": "PandaPool",
+          "name": "Pandapool",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_PandaPool_78bd2983.png",
           "isMapped": true
         },
         {
-          "id": "SuperSkrull",
-          "name": "Super Skrull",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_SuperSkrull_472556f4.png",
+          "id": "X23",
+          "name": "X-23",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_X23_d15b6740.png",
           "isMapped": true
         }
       ],
       "totalBattles": 89,
       "defensiveWins": 14,
       "defendRate": 15.7
+    },
+    {
+      "characters": [
+        {
+          "id": "BladeMighty",
+          "name": "Blade (Mighty)",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_BladeMighty_a93a93c7.png",
+          "isMapped": true
+        },
+        {
+          "id": "Maestro",
+          "name": "Maestro",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Maestro_bd8714ac.png",
+          "isMapped": true
+        },
+        {
+          "id": "RachelColeAlves",
+          "name": "Rachel Cole-Alves",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_RachelColeAlves_2b505892.png",
+          "isMapped": true
+        },
+        {
+          "id": "SpiderMan",
+          "name": "Spider-Man",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_SpiderMan_4fdcec3d.png",
+          "isMapped": true
+        },
+        {
+          "id": "SpiderWomanJulia",
+          "name": "Spider-Woman (Julia)",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_SpiderWomanJulia_d937fcea.png",
+          "isMapped": true
+        }
+      ],
+      "totalBattles": 89,
+      "defensiveWins": 13,
+      "defendRate": 14.6
     },
     {
       "characters": [
@@ -58826,33 +58863,33 @@
     {
       "characters": [
         {
-          "id": "Angel",
-          "name": "Angel",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Angel_6310563d.png",
+          "id": "DaredevilModern",
+          "name": "Daredevil (Modern)",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_DaredevilModern_c9600c0f.png",
           "isMapped": true
         },
         {
-          "id": "JeanGrey",
-          "name": "Jean Grey",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_JeanGrey_9b53bf4a.png",
+          "id": "HitMonkey",
+          "name": "Hit-Monkey",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_HitMonkey_68aa16e7.png",
           "isMapped": true
         },
         {
-          "id": "Jubilee",
-          "name": "Jubilee",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Jubilee_613b5dda.png",
+          "id": "Mephisto",
+          "name": "Mephisto",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Mephisto_9c8a7c7e.png",
           "isMapped": true
         },
         {
-          "id": "StormMighty",
-          "name": "Storm (Mighty)",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_StormMighty_88e12023.png",
+          "id": "Punisher",
+          "name": "Punisher",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Punisher_c270e1bc.png",
           "isMapped": true
         },
         {
-          "id": "Wolverine",
-          "name": "Wolverine",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Wolverine_ee1eea4b.png",
+          "id": "SilverSable",
+          "name": "Silver Sable",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_SilverSable_ef97ab93.png",
           "isMapped": true
         }
       ],
@@ -58909,6 +58946,37 @@
       "totalBattles": 89,
       "defensiveWins": 10,
       "defendRate": 11.2
+    },
+    {
+      "characters": [
+        {
+          "id": "CaptainAmerica",
+          "name": "Captain America",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_CaptainAmerica_5d76161e.png",
+          "isMapped": true
+        },
+        {
+          "id": "CaptainCarter",
+          "name": "Captain Carter",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_CaptainCarter_30cd29b5.png",
+          "isMapped": true
+        },
+        {
+          "id": "CosmicGhostRider",
+          "name": "Cosmic Ghost Rider",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_CosmicGhostRider_5d1208ce.png",
+          "isMapped": true
+        },
+        {
+          "id": "StarBrand",
+          "name": "Starbrand",
+          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_StarBrand_cdb6299a.png",
+          "isMapped": true
+        }
+      ],
+      "totalBattles": 89,
+      "defensiveWins": 8,
+      "defendRate": 9
     },
     {
       "characters": [
@@ -58987,43 +59055,6 @@
     {
       "characters": [
         {
-          "id": "BetaRayBill",
-          "name": "Beta Ray Bill",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_BetaRayBill_5aa11433.png",
-          "isMapped": true
-        },
-        {
-          "id": "Hela",
-          "name": "Hela",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Hela_f0604f02.png",
-          "isMapped": true
-        },
-        {
-          "id": "Loki",
-          "name": "Loki",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Loki_896c64c2.png",
-          "isMapped": true
-        },
-        {
-          "id": "LokiTeen",
-          "name": "Loki (Teen)",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_LokiTeen_76e71c3c.png",
-          "isMapped": true
-        },
-        {
-          "id": "Vahl",
-          "name": "Vahl",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Vahl_f3b025f1.png",
-          "isMapped": true
-        }
-      ],
-      "totalBattles": 89,
-      "defensiveWins": 5,
-      "defendRate": 5.6
-    },
-    {
-      "characters": [
-        {
           "id": "Coulson",
           "name": "Agent Coulson",
           "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Coulson_34872e23.png",
@@ -59057,43 +59088,6 @@
       "totalBattles": 89,
       "defensiveWins": 4,
       "defendRate": 4.5
-    },
-    {
-      "characters": [
-        {
-          "id": "Nimrod",
-          "name": "Nimrod",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Nimrod_144f1b34.png",
-          "isMapped": true
-        },
-        {
-          "id": "OmegaSentinel",
-          "name": "Omega Sentinel",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_OmegaSentinel_cbc7c0f5.png",
-          "isMapped": true
-        },
-        {
-          "id": "ScientistSupreme",
-          "name": "Scientist Supreme",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_ScientistSupreme_344d789b.png",
-          "isMapped": true
-        },
-        {
-          "id": "Sentinel",
-          "name": "Sentinel",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Sentinel_c523c357.png",
-          "isMapped": true
-        },
-        {
-          "id": "Ultron",
-          "name": "Ultron",
-          "portrait": "https://assets.marvelstrikeforce.com/imgs/Portrait_Ultron_6e1fbd4f.png",
-          "isMapped": true
-        }
-      ],
-      "totalBattles": 89,
-      "defensiveWins": 3,
-      "defendRate": 3.4
     },
     {
       "characters": [
